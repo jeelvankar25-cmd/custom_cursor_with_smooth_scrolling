@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: neu;
+}
+
+*::selection {
+  color: #fff;
+  background-color: #222222;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+@font-face {
+  font-family: neu;
+  src: url(NeueMontreal-Medium.woff2);
+}
+
+.cursor {
+  width: 15px;
+  height: 15px;
+  background-color: #222222;
+  border-radius: 50%;
+  position: fixed;
+  z-index: 99;
+  mix-blend-mode: difference;
+  transform: translate(-50%, -50%);
+}
+
+#page1 {
+  width: 100%;
+  height: 100vh;
+  background-color: #d4c9c9;
+  padding: 0vw 3vw;
+  position: relative;
+  z-index: 98;
+}
+
+#page1 nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2.1vw 0vw;
+}
+
+#page1 nav h3 {
+  font-size: 1.5vw;
+  text-transform: uppercase;
+  transition: all ease 0.2s;
+}
+
+#page1 nav h3:hover a {
+  color: #fff;
+  transition: all ease 0.2s;
+}
+
+#page1 nav h3 a {
+  text-decoration: none;
+  color: #222222;
+  transition: all ease 0.2s;
+}
+
+#page1 h1 {
+  text-transform: uppercase;
+  font-size: 11vw;
+  font-weight: 500;
+  line-height: 10vw;
+  color: #222222;
+}
+
+#page1 h1:nth-child(2) {
+  margin-top: 0vw;
+}
+
+#page1 h1:nth-child(4) {
+  color: #fff;
+}
+
+.texts {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+#page2 {
+  width: 100%;
+  height: 100vh;
+  background-color: #d4c9c9;
+  padding: 0vw 3vw;
+  position: relative;
+  z-index: 98;
+}
+
+#page2 h1 {
+  text-transform: uppercase;
+  font-size: 11vw;
+  font-weight: 500;
+  line-height: 10vw;
+  color: #222222;
+}
+
+#page2 h1:nth-child(1) {
+  padding-top: 5.5vw;
+}
+
+#page2 h1:nth-child(3) {
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .cursor {
+    display: none;
+  }
+
+  #page1 {
+    padding: 0vw 4vw;
+  }
+
+  #page1 nav {
+    padding: 4vw 0vw;
+  }
+
+  #page1 nav h3 {
+    font-size: 1.7vw;
+  }
+
+  #page1 h1 {
+    text-transform: uppercase;
+    font-size: 14vw;
+    font-weight: 500;
+    line-height: 13vw;
+    color: #222222;
+  }
+
+  .texts {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  #page1 h1:nth-child(2) {
+    margin-top: 0vw;
+  }
+
+  #page2 {
+    padding: 0vw 4vw;
+  }
+
+  #page2 h1 {
+    text-transform: uppercase;
+    font-size: 13vw;
+    font-weight: 500;
+    line-height: 12vw;
+    color: #222222;
+  }
+
+  #page2 h1:nth-child(1) {
+    padding-top: 5.5vw;
+  }
+
+  #page2 h1:nth-child(3) {
+    color: #fff;
+  }
+}
+
+@media (max-width: 600px) {
+  #page1 {
+    padding: 0vw 5vw;
+  }
+
+  #page1 nav {
+    padding: 5vw 0vw;
+  }
+
+  #page1 nav h3 {
+    font-size: 3vw;
+  }
+
+  #page1 h1 {
+    font-size: 14vw;
+    line-height: 14vw;
+  }
+}

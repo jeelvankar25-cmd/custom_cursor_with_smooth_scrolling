@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Locomotive Scroll | Detection of elements in viewport & smooth scrolling
+      with parallax effects.
+    </title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/lenis@1.1.13/dist/lenis.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <main>
+      <section id="page1">
+        <nav>
+          <h3><a href="#">Locomotive.ca</a></h3>
+          <h3>v4.x – Edition</h3>
+        </nav>
+        <div class="texts">
+          <h1>Locomotive</h1>
+          <h1>Scroll</h1>
+          <h1>v4.x</h1>
+        </div>
+      </section>
+      <section id="page2">
+        <div class="texts">
+          <h1>Did you</h1>
+          <h1>Enjoyed</h1>
+          <h1>Scrolling</h1>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
